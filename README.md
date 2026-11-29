@@ -4,11 +4,11 @@ Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-912
 developer
 ---------
 
-I am bibi hafsa , a creative individual student with 2 year of experience in frontend development as html , css and javascript haven't work yet professionally
+I am bibi hafsa , a creative individual student with 3 year of experience in frontend development as html , css and javascript haven't work yet professionally
 
 * 🌍  I'm based in pakistan
 * 🖥️  See my portfolio at [my profile](http://www.linkedin.com/in/bibi-hafsa42382)
-* ✉️  You can contact me at [chin66619@gmail.com](mailto:chin66619@gmail.com)
+* ✉️  You can contact me at [bhafii66619@gmail.com](mailto:bhafii66619@gmail.com)
 * 🧠  I'm currently learning app development
 
 <p align="left">
